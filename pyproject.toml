@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scdllm-lab"
+version = "0.1.0"
+description = "Toy simulation of semi-continuous diffusion LLMs: retained continuous states, confidence-gated commits"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[tool.setuptools]
+packages = ["scdllm_lab"]
